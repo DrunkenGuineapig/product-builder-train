@@ -15,6 +15,23 @@
         <h1>Lotto Number Generator</h1>
         <div id="numbers-container" class="numbers-container"></div>
         <button id="generate-button">Generate Numbers</button>
+
+        <hr class="divider">
+
+        <section class="contact-section">
+            <h2>Partnership Inquiry</h2>
+            <form action="https://formspree.io/f/mbdavrpn" method="POST" id="contact-form">
+                <div class="form-group">
+                    <label for="email">Your Email</label>
+                    <input type="email" id="email" name="email" placeholder="example@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="4" placeholder="How can we collaborate?" required></textarea>
+                </div>
+                <button type="submit" class="submit-button">Send Message</button>
+            </form>
+        </section>
     </div>
     <script src="main.js"></script>
 </body>

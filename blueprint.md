@@ -17,6 +17,7 @@ This is a simple web application that generates random lottery numbers. It provi
 *   **Functionality:**
     *   Generates 6 unique random numbers from 1 to 45.
     *   Displays the numbers on the screen when the "Generate Numbers" button is clicked.
+    *   **Partnership Inquiry:** A contact form powered by Formspree for business inquiries.
 *   **Technology:**
     *   HTML5
     *   CSS3 (with CSS Variables, Flexbox)
