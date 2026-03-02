@@ -1,9 +1,7 @@
-
 document.addEventListener('DOMContentLoaded', () => {
     const generateButton = document.getElementById('generate-button');
     const numbersContainer = document.getElementById('numbers-container');
     const themeToggleButton = document.getElementById('theme-toggle-button');
-    const body = document.body;
 
     // Theme initialization
     const savedTheme = localStorage.getItem('theme') || 'light';
@@ -24,7 +22,6 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     generateButton.addEventListener('click', () => {
-...
         numbersContainer.innerHTML = ''; // Clear previous numbers
         const lottoNumbers = new Set();
 
