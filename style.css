@@ -1,37 +1,77 @@
 
 :root {
-    --main-bg-color: #f0f0f0;
+    --main-bg-color: #f8f9fa;
     --container-bg-color: #ffffff;
     --primary-color: #4a90e2;
     --secondary-color: #50e3c2;
     --text-color: #333333;
     --shadow-color: rgba(0, 0, 0, 0.1);
+    --button-glow: rgba(74, 144, 226, 0.5);
+}
+
+[data-theme="dark"] {
+    --main-bg-color: #1a1a1a;
+    --container-bg-color: #2d2d2d;
+    --primary-color: #61a0e9;
+    --secondary-color: #6ef1d6;
+    --text-color: #f0f0f0;
+    --shadow-color: rgba(0, 0, 0, 0.4);
+    --button-glow: rgba(97, 160, 233, 0.6);
 }
 
 body {
-    font-family: 'Helvetica Neue', sans-serif;
+    font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, Roboto, 'Helvetica Neue', 'Segoe UI', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif;
     background-color: var(--main-bg-color);
-    background-image: url('data:image/svg+xml,%3Csvg width="100" height="100" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"%3E%3Cpath d="M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm13-56c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm43 6c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm-4-64c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm-3 23c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zm-34 53c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zm60-31c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5z" id="a" fill-opacity="0.07" fill="%234a90e2"/%3E%3Cuse xlink:href="%23a" x="-100"/%3E%3Cuse xlink:href="%23a" y="-100"/%3E%3Cuse xlink:href="%23a" x="-100" y="-100"/%3E%3C/svg%3E');
+    background-image: url('data:image/svg+xml,%3Csvg width="100" height="100" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"%3E%3Cpath d="M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm13-56c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm43 6c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm-4-64c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm-3 23c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zm-34 53c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zm60-31c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5z" id="a" fill-opacity="0.05" fill="%234a90e2"/%3E%3Cuse xlink:href="%23a" x="-100"/%3E%3Cuse xlink:href="%23a" y="-100"/%3E%3Cuse xlink:href="%23a" x="-100" y="-100"/%3E%3C/svg%3E');
     margin: 0;
     display: flex;
     justify-content: center;
     align-items: center;
     min-height: 100vh;
+    transition: background-color 0.3s ease;
+}
+
+.theme-toggle {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+.theme-toggle button {
+    background: var(--container-bg-color);
+    border: 2px solid var(--primary-color);
+    color: var(--text-color);
+    padding: 10px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.theme-toggle button:hover {
+    background: var(--primary-color);
+    color: white;
 }
 
 .container {
+    position: relative;
     text-align: center;
     background-color: var(--container-bg-color);
     padding: 40px;
-    border-radius: 20px;
-    box-shadow: 0 10px 20px var(--shadow-color), 0 6px 6px var(--shadow-color);
+    border-radius: 24px;
+    box-shadow: 0 20px 40px var(--shadow-color);
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+    max-width: 500px;
+    width: 90%;
 }
 
 h1 {
     color: var(--text-color);
-    font-size: 2.5em;
-    margin-bottom: 20px;
+    font-size: 2.2em;
+    margin-bottom: 30px;
+    font-weight: 800;
 }
+
 
 .numbers-container {
     display: flex;

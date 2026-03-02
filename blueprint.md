@@ -8,6 +8,7 @@ This is a simple web application that generates random lottery numbers. It provi
 
 *   **UI/UX:**
     *   A clean, modern interface with a "premium" feel.
+    *   **Theme Toggle:** Support for Dark Mode and Light Mode with a persistent user preference.
     *   A visually balanced layout with a subtle noise texture on the background.
     *   A prominent title and a clear call-to-action button.
     *   Generated numbers are displayed in styled circles.
@@ -21,9 +22,9 @@ This is a simple web application that generates random lottery numbers. It provi
     *   CSS3 (with CSS Variables, Flexbox)
     *   Vanilla JavaScript (ES6)
 
-## Current Plan: Initial Setup
+## Current Plan: Initial Setup & Theme Support
 
 1.  **Create `blueprint.md`:** Document the project's purpose, features, and the plan for the initial version.
-2.  **Modify `index.html`:** Set up the basic HTML structure for the lottery number generator, including a title, a container for the numbers, and a button.
-3.  **Modify `style.css`:** Apply modern CSS to style the page, including a premium theme with textures, shadows, and a responsive layout.
-4.  **Modify `main.js`:** Implement the JavaScript logic to generate and display 6 unique random numbers between 1 and 45 when the button is clicked.
+2.  **Modify `index.html`:** Set up the basic HTML structure for the lottery number generator, including a theme toggle button.
+3.  **Modify `style.css`:** Apply modern CSS with dark/light mode support using CSS variables.
+4.  **Modify `main.js`:** Implement JavaScript logic for generating numbers and theme switching.
